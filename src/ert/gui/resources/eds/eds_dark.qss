@@ -78,3 +78,16 @@ QScrollArea#suggestor_scroll QScrollBar::handle {
 QScrollArea#suggestor_scroll QScrollBar::sub-line:vertical, QScrollArea#suggestor_scroll QScrollBar::add-line:vertical {
     background: none;
 }
+
+/* Accordion */
+Accordion QPushButton#accordion_header {
+    border: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 40);
+    padding: 0px 16px;
+    text-align: left;
+    font-size: 16px;
+    font-weight: 500;
+}
+Accordion QPushButton#accordion_header:hover {
+    background-color: rgba(255, 255, 255, 20);
+}
